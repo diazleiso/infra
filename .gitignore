@@ -1,0 +1,9 @@
+#Ignore terraform state files
+.terraform
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+#python files
+app/__pycache__/
+app/env
